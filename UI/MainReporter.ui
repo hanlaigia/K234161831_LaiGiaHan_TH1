@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainReporter</class>
+ <widget class="QMainWindow" name="MainReporter">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1200</width>
+    <height>750</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Reporter Dashboard</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayoutMain">
+    <item>
+     <widget class="QLabel" name="labelTitle">
+      <property name="text">
+       <string>📊 GIAO DIỆN REPORTER - THỐNG KÊ</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font-size:22px; font-weight:bold; margin:12px; color:#1e272e;</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayoutButtons">
+      <item>
+       <widget class="QPushButton" name="pushButtonTopTransaction">
+        <property name="text">
+         <string>Top giao dịch lớn nhất</string>
+        </property>
+        <property name="minimumWidth">
+         <number>180</number>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="pushButtonTopCustomers">
+        <property name="text">
+         <string>Top N khách hàng</string>
+        </property>
+        <property name="minimumWidth">
+         <number>150</number>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="pushButtonPlot">
+        <property name="text">
+         <string>Biểu đồ phân bố</string>
+        </property>
+        <property name="minimumWidth">
+         <number>150</number>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="pushButtonLogout">
+        <property name="text">
+         <string>Đăng xuất</string>
+        </property>
+        <property name="minimumWidth">
+         <number>100</number>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayoutFilters">
+      <item>
+       <widget class="QLabel" name="labelN">
+        <property name="text">
+         <string>N:</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="lineEditN">
+        <property name="maximumWidth">
+         <number>60</number>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="labelT1">
+        <property name="text">
+         <string>Từ ngày:</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="lineEditT1">
+        <property name="maximumWidth">
+         <number>120</number>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="labelT2">
+        <property name="text">
+         <string>Đến ngày:</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="lineEditT2">
+        <property name="maximumWidth">
+         <number>120</number>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayoutMainContent">
+      <item>
+       <layout class="QVBoxLayout" name="verticalLayoutLeft">
+        <item>
+         <widget class="QLabel" name="labelResult">
+          <property name="text">
+           <string>Kết quả sẽ hiển thị tại đây...</string>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">font-size:16px; margin:8px; color:#2c3e50;</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="tableWidget">
+          <property name="minimumHeight">
+           <number>400</number>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QWidget" name="chartWidget">
+        <property name="minimumWidth">
+         <number>700</number>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color:#f9f9f9; border:1px solid #dcdde1; border-radius:8px; margin:6px;</string>
+        </property>
+        <layout class="QVBoxLayout" name="layoutChart"/>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>CustomerClusterApp</class>
+ <widget class="QMainWindow" name="CustomerClusterApp">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>1100</width><height>700</height></rect>
+  </property>
+  <property name="windowTitle"><string>Customer Clustering Dashboard</string></property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayoutMain">
+
+    <item>
+     <widget class="QLabel" name="labelTitle">
+      <property name="text"><string>🤖 GOM CỤM KHÁCH HÀNG BẰNG K-MEANS</string></property>
+      <property name="alignment"><set>Qt::AlignCenter</set></property>
+      <property name="styleSheet"><string notr="true">font-size:22px; font-weight:bold; margin:10px;</string></property>
+     </widget>
+    </item>
+
+    <item>
+     <layout class="QHBoxLayout" name="layoutTop">
+      <item><widget class="QPushButton" name="pushButtonTrain"><property name="text"><string>Vẽ Elbow</string></property></widget></item>
+      <item><widget class="QLabel" name="labelClusters"><property name="text"><string>Số cụm (k):</string></property></widget></item>
+      <item><widget class="QLineEdit" name="lineEditClusters"><property name="maximumWidth"><number>80</number></property></widget></item>
+      <item><widget class="QPushButton" name="pushButtonShowClusters"><property name="text"><string>Gom cụm</string></property></widget></item>
+      <item><widget class="QPushButton" name="pushButtonClose"><property name="text"><string>Thoát</string></property></widget></item>
+     </layout>
+    </item>
+
+    <item>
+     <layout class="QHBoxLayout" name="layoutMain">
+      <item>
+       <layout class="QVBoxLayout" name="layoutLeft">
+        <item><widget class="QLabel" name="labelResult"><property name="text"><string>Kết quả hiển thị tại đây...</string></property></widget></item>
+        <item><widget class="QTableWidget" name="tableWidget"/></item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QWidget" name="chartWidget">
+        <layout class="QVBoxLayout" name="layoutChart"/>
+       </widget>
+      </item>
+     </layout>
+    </item>
+
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
